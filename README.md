@@ -16,6 +16,8 @@ Web and graphic designer based in Wisconsin. I build mobile-first websites for l
 **[日本geo](https://github.com/Diego-ChavezArreola/nihon-geo)**: a map game for learning Japan's prefectures, cities, and landmarks. TypeScript + Vite.
 &nbsp;&nbsp;→ [Play it](https://diego-chavezarreola.github.io/nihon-geo/)
 
+**[kana-sort](https://github.com/Diego-ChavezArreola/kana-sort)**: sorts Japanese vocabulary CSVs into dictionary order before they go into Anki. Python, with unit tests.
+
 **[Python tools](https://github.com/Diego-ChavezArreola/HobbyProjects)**: CLI tools using the Google Drive API, MongoDB, GraphQL, and web scraping.
 
 ---
