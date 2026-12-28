@@ -18,6 +18,8 @@ Web and graphic designer based in Wisconsin. I build mobile-first websites for l
 
 **[kana-sort](https://github.com/Diego-ChavezArreola/kana-sort)**: sorts Japanese vocabulary CSVs into dictionary order before they go into Anki. Python, with unit tests.
 
+**[one-new-word](https://github.com/Diego-ChavezArreola/one-new-word)**: picks out Japanese sentences with exactly one word you don't know yet, ready to import into Anki. Python, with unit tests.
+
 **[Python tools](https://github.com/Diego-ChavezArreola/HobbyProjects)**: CLI tools using the Google Drive API, MongoDB, GraphQL, and web scraping.
 
 ---
