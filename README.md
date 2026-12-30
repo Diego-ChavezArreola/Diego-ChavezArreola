@@ -20,6 +20,8 @@ Web and graphic designer based in Wisconsin. I build mobile-first websites for l
 
 **[one-new-word](https://github.com/Diego-ChavezArreola/one-new-word)**: picks out Japanese sentences with exactly one word you don't know yet, ready to import into Anki. Python, with unit tests.
 
+**[pitch-mark](https://github.com/Diego-ChavezArreola/pitch-mark)**: draws Japanese pitch accent marks over readings for Anki cards. Python, with unit tests.
+
 **[Python tools](https://github.com/Diego-ChavezArreola/HobbyProjects)**: CLI tools using the Google Drive API, MongoDB, GraphQL, and web scraping.
 
 ---
