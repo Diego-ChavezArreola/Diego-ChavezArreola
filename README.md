@@ -1,8 +1,6 @@
-<img src="graphics/header.svg" width="100%" alt="こんにちは, I'm Diego. Design, web and Japanese study tools.">
+<img src="graphics/header.png" width="100%" alt="I like to learn 日本語">
 
-I'm a web and graphic designer in Wisconsin. Lately I've been building things that make learning Japanese less of a chore.
-
-**Open to remote roles** in IT support, QA, web design and technical support. ✉️ diego.chavez.tschool@gmail.com
+Lately I've been building things for learning Japanese.
 
 ## Featured work
 
