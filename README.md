@@ -47,6 +47,8 @@ Stream branding, event posters, and social graphics made in Adobe Photoshop.
   <img src="graphics/aquanick-title.jpg" width="66%" alt="Title card">
 </p>
 
+<a href="https://www.buymeacoffee.com/bakerjp"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"></a>
+
 ## Toolbox
 
 `TypeScript` `JavaScript` `Python` `HTML` `CSS` `Blood` `Git` `Photoshop` `Cloudflare Pages` `GitHub Pages` `Microsoft 365` `Google Workspace`
